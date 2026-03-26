@@ -1,0 +1,10 @@
+{
+  "domain": "smhi",
+  "name": "SMHI Weather",
+  "version": "1.0.0",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/Hacking-Robots-and-Beer/smhi-skill",
+  "iot_class": "cloud_polling",
+  "requirements": []
+}

@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Setup SMHI Weather",
+        "description": "Enter coordinates for weather data. Defaults to your Home Assistant location.",
+        "data": {
+          "lat": "Latitude",
+          "lon": "Longitude"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to SMHI API",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This location is already configured"
+    }
+  }
+}
